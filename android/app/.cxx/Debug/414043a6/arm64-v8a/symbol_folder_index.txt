@@ -1,0 +1,1 @@
+C:\Users\Omen\AndroidStudioProjects\ads\build\app\intermediates\cxx\Debug\414043a6\obj\arm64-v8a

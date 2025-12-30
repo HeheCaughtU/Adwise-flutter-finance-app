@@ -1,0 +1,2 @@
+C:/Users/Omen/AndroidStudioProjects/ads/android/app/.cxx/Debug/414043a6/x86/CMakeFiles/edit_cache.dir
+C:/Users/Omen/AndroidStudioProjects/ads/android/app/.cxx/Debug/414043a6/x86/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "345223121737",
+    "firebase_url": "https://adwise-72b05-default-rtdb.firebaseio.com",
+    "project_id": "adwise-72b05",
+    "storage_bucket": "adwise-72b05.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:345223121737:android:b2a7ea496487862d536898",
+        "android_client_info": {
+          "package_name": "com.example.ads"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "345223121737-jooio07clc8lud1ibiggu5se22oa2c4l.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ads",
+            "certificate_hash": "4569b86128f75420fe52236ea8c580f8bd7cdf2b"
+          }
+        },
+        {
+          "client_id": "345223121737-5h33720l1lh5kh8htd5t7eigc4dp7e3s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAl-pMDIlHndzK66104MVSOXI3429NDDN8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "345223121737-5h33720l1lh5kh8htd5t7eigc4dp7e3s.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
